@@ -14,8 +14,6 @@
 > **缓存命中 = 这次请求的 prompt 前缀和之前某次完全一致，推理引擎直接复用上次算好的 KV Cache，跳过重算。**
 > 省的不是"思考"，而是重复的计算 —— 表现为首 token 更快（TTFT ↓）、命中部分更便宜（通常约 1 折计费）。
 
-🔗 **在线预览**：http://xiaobang.ctripcorp.com/chengxiaobang/site/c59091db6e4baaa52bd89880e6f68372/ （公司内网）
-
 ## ✨ 页面内容
 
 | 章节 | 形式 | 讲什么 |
