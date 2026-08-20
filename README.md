@@ -1,6 +1,6 @@
 # 大模型的缓存命中究竟是什么 · 交互式讲解
 
-![hero banner](images/hero-banner.png)
+![页面截图](img.png)
 
 <p>
   <img alt="纯静态" src="https://img.shields.io/badge/%E7%BA%AF%E9%9D%99%E6%80%81-HTML%2FCSS%2FJS-e8b64c">
@@ -28,15 +28,13 @@
 | 06 工程实践 | 卡片 | 如何写出"缓存友好"的 prompt（静态前置、动态后置…） |
 | 07 FAQ | 折叠面板 | "命中会不会返回旧答案？"等常见误解 |
 
-![prefix match](images/prefix-match.png)
-
 ## 🚀 本地运行
 
 无任何构建步骤、无外部依赖，直接用浏览器打开：
 
 ```bash
 # 方式一：双击打开
-visual-explainer/llm-cache-hit-explainer.html
+llm-cache-hit-explainer.html
 
 # 方式二：起个本地服务（可选）
 npx serve .
@@ -46,12 +44,9 @@ npx serve .
 
 ```
 .
-├── README.md
-├── images/                              # README 配图
-│   ├── hero-banner.png
-│   └── prefix-match.png
-└── visual-explainer/
-    └── llm-cache-hit-explainer.html     # 交互式讲解页面（单文件，自包含）
+├── README.md                      # 本文件
+├── img.png                        # 页面截图
+└── llm-cache-hit-explainer.html   # 交互式讲解页面（单文件，自包含）
 ```
 
 ## 🧠 核心知识点速记
